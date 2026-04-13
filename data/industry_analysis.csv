@@ -1,0 +1,11 @@
+industry,avg_salary,median_salary,job_count,avg_experience
+Finance,156304.1,135000.0,365,5.8
+Technology,149035.0,133000.0,600,5.6
+E-Commerce,148525.3,132500.0,198,6.2
+Healthcare,130850.0,114500.0,240,5.7
+Telecom,128516.9,111000.0,89,5.2
+Media,120680.0,109000.0,75,5.7
+Manufacturing,115270.6,106000.0,85,5.8
+Consulting,113633.3,101000.0,150,5.0
+Education,105241.8,93000.0,91,5.9
+Government,100243.0,92000.0,107,4.8
